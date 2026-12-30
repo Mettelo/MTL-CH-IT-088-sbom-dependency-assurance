@@ -4,6 +4,8 @@ Start here before implementation. Source links are publisher-listed or construct
 
 ## Recommended acquisition and readiness
 
+[Latest data-readiness review](READINESS_STATUS.md) — verified checks and outstanding external transfer status.
+
 **Recommended offline route:** [bundled official BOM](samples/publisher/bom_v1.json) and [offline version-specific schemas and licences](samples/publisher/README.md). Run --prepare. Example has three components and no dependency array; create a separate synthetic baseline edge for B06/B07 without modifying original.
 
 All default data available locally in this repository after clone/ZIP or local preparation. No external data download needed. Run `python scripts/check_inputs.py --prepare` from repository root. The optional helper checks format, field names, minimum record counts and hashes without overwriting. --download attempts only the listed official endpoints and does not certify availability. --prepare copies/builds local publisher inputs. See [participant checklist](../project/PARTICIPANT_CHECKLIST.md). When actual source cannot open, stop and use documented publisher alternatives.
