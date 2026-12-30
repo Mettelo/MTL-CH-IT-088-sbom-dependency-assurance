@@ -1,0 +1,11 @@
+case_id,mutation,expected
+B01,add one valid fictional component with unique identity,added
+B02,remove one component and corresponding edges,removed
+B03,change version of one otherwise stable component identity,version_changed
+B04,change declared licence of one component,licence_changed
+B05,remove declared licence from one component,licence_unknown
+B06,add a valid dependency edge between existing distinct components,edge_added
+B07,remove one existing dependency edge (or first add known reference edge in baseline copy),edge_removed
+B08,duplicate bom-ref for two distinct components,reject_or_manual_review
+B09,create dependency reference to absent component,reject_or_manual_review
+B10,truncate JSON to make parser fail,reject
