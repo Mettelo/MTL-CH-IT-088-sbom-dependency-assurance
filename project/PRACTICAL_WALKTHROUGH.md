@@ -5,6 +5,15 @@ This is step-by-step guidance, not completed solution code. CycloneDX example BO
 ## Phase 0 — make inputs ready
 Open bom_v1.json, read bomFormat and specVersion, count components and inspect one licence entry. Do not assume every component declares a licence. Complete [source manifest](../data/metadata/SOURCE_MANIFEST.md); record file hashes, field mapping and baseline counts before selecting evaluation examples.
 
+### First practical check: inspect BOM version
+After downloading, run:
+
+```sh
+python -c "import json; b=json.load(open('data/raw/bom_v1.json')); print(b.get('bomFormat'),b.get('specVersion')); print(len(b.get('components',[])),len(b.get('dependencies',[])))"
+```
+
+Check the official schema repository under schema/ for bom-1.3.schema.json and any referenced schema files; record exact version/revision and resolve local references rather than mixing versions. Create a known control copy, then the first fixture B01 with a valid fictional added component. Compare set counts and verify component identity does not collapse different packages with similar names. Run malformed JSON protection before generating reports.
+
 ## Phase 1 — Prepare
 
 Inspect BOM schema version and component/dependency presence. Record count and IDs; use purl where present, otherwise documented identity (not name alone where ambiguous).

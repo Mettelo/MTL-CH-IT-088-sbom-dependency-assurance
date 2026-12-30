@@ -1,6 +1,8 @@
 # Keep external raw data, local environment and weights out of Git
 /data/raw/*
 !/data/raw/.gitkeep
+# Derived data is local by default. For approved small non-sensitive derived deliverables only,
+# explicitly add a file with git add -f data/processed/<filename> after checking rights.
 /data/processed/*
 !/data/processed/.gitkeep
 .venv/
