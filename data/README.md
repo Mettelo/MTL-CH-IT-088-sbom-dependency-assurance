@@ -12,3 +12,8 @@ Official CC0 CycloneDX example JSON plus supplied mutation scenarios.
 **Required fields:** bomFormat, specVersion, components[].bom-ref/name/version/purl/licenses, dependencies[].ref/dependsOn; some fields may be missing. Preserve unknown licence and identity ambiguity.
 
 Keep originals under raw/ and working results under processed/. See [dictionary](DATA_DICTIONARY.md), [source register](SOURCE_REGISTER.md) and [manifest](metadata/SOURCE_MANIFEST.md). Use supplied fixture labels only for evaluation. No real client information. External files not bundled unless listed.
+
+## Default licensed local source
+
+**Recommended offline route:** [bundled official BOM](samples/publisher/bom_v1.json) and [offline version-specific schemas and licences](samples/publisher/README.md). Run --prepare. Example has three components and no dependency array; create a separate synthetic baseline edge for B06/B07 without modifying original.
+

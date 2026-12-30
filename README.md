@@ -14,6 +14,7 @@ Can the team use an automated SBOM diff as release-review evidence?
 CycloneDX example BOM v1.3, a second derived version with known changes and 10 validation fixtures. Compare component IDs/purl/name-version and declared dependency edges; no live package scanning or exploitation.
 
 ## Start here
+- **[Participant checklist — follow in order](project/PARTICIPANT_CHECKLIST.md)**: input validation, work sequence, evidence contract and success gate. Default licensed dataset now bundled; no separate external data download required.
 - [Data download and access guide](data/DOWNLOAD_GUIDE.md) — exact files, direct and alternative routes, local paths, rights and data readiness checks.
 - [Getting started](project/GETTING_STARTED.md) — prerequisites, setup and first checkpoint.
 
@@ -46,7 +47,7 @@ Follow [practical walkthrough](project/PRACTICAL_WALKTHROUGH.md) and [requiremen
 | D3 | outputs/component_diff.csv; outputs/dependency_diff.csv; outputs/test_results.csv | Added/removed/version/licence/edge changes plus warnings and fixture outcomes. |
 | D4 | reports/release_review.md | Release-review decision, unknown licence list and limitations. |
 
-See [detailed handover requirements](project/DELIVERABLES.md). An editable application, code or workbook and actual test evidence are required; screenshots alone do not qualify.
+See [detailed handover requirements](project/DELIVERABLES.md) and [exact output fields and blank schemas](templates/OUTPUT_CONTRACT.md). An editable application, code or workbook and actual test evidence are required; screenshots alone do not qualify.
 
 ## Success criteria
 | ID | Acceptance evidence |

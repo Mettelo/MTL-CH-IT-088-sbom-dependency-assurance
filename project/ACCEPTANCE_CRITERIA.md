@@ -19,3 +19,9 @@ change detection = correctly detected seeded changes / seeded changes; invalid B
 5. Clean rerun representative cases; report actual command, date and outcome. No fabricated pass.
 
 A below-threshold model can be an honest completed evaluation; do not recommend release if target fails. Mandatory safety/source/reproducibility failures are incomplete until resolved.
+
+## Participant completion gate
+
+10 fixture tests plus clean control, seeded valid changes found, malformed input rejected; inventory before + additions − removals = after; unknown licence not assumed compliant.
+
+Validate the [output contract](../templates/OUTPUT_CONTRACT.md). Pilot targets are decision rules, not achieved results. Retain full failure denominators.

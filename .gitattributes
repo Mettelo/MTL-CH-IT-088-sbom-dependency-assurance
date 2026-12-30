@@ -1,0 +1,2 @@
+# Preserve publisher bytes.
+data/samples/publisher/** -text
